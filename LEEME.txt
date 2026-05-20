@@ -1,0 +1,8 @@
+﻿SAC Interactivo - version USB sin dependencias
+
+Para usarla:
+1. Copia esta carpeta completa al USB.
+2. Haz doble clic en ABRIR_APLICACION.bat o en index.html.
+3. No necesita Node.js, npm, backend ni servidor local.
+
+Actualizado: movimientos corregidos a giro de muneca, extension de brazo y flexion de brazo.
